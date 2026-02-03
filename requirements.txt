@@ -1,0 +1,16 @@
+# Core Libraries
+argostranslate==1.9.0  # Latest stable version
+transformers==4.40.0  # For M2M100/NLLB
+torch==2.3.0
+
+# Language Data Packs (Pre-installed)
+argos-translate-files
+
+# FastAPI & Server
+fastapi==0.110.0
+uvicorn==0.29.0
+python-multipart==0.0.9
+
+# Utilities
+tqdm==4.66.2  # For download progress
+requests==2.31.0  # For HTTP calls
